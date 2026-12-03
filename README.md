@@ -22,7 +22,7 @@ The Windows tool is `ccp.ps1`; on macOS and Linux it is `ccp.bash`. They share t
 Put this folder wherever you want to keep it, then run once from PowerShell:
 
 ```powershell
-F:\claude-profiles\ccp.ps1 install
+D:\workspace\claude-profiles\ccp.ps1 install
 ```
 
 This makes `ccp` a command:
@@ -174,7 +174,7 @@ permission mode for that run and does not change the saved one.
 
 ```json
 [{"number":2,"name":"work","active":false,"default":false,
-  "path":"F:\\claude-profiles\\profiles\\work","permissions":"auto",
+  "path":"D:\\workspace\\claude-profiles\\profiles\\work","permissions":"auto",
   "note":"team account","pool":true}]
 ```
 
@@ -206,7 +206,7 @@ single profile:
 [{"index":2,"profile":"work","note":"team account","status":"ok","error":null,
   "five_hour":null,
   "week":{"percent":47,"resets_at":"2026-11-12T15:59:59Z"},
-  "number":2,"path":"F:\\claude-profiles\\profiles\\work","pool":true,
+  "number":2,"path":"D:\\workspace\\claude-profiles\\profiles\\work","pool":true,
   "headroom_percent":53,"available":true}]
 ```
 
